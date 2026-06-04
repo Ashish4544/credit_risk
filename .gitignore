@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda
+.conda/
+.env
+.venv/
+venv/
+
+# VS Code
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Dataset
+data/
+
+# CatBoost artifacts
+catboost_info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+tmp/
+
